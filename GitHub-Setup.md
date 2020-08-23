@@ -39,5 +39,6 @@ In order to make it easier to push and pull your code to GitHub, it's best to se
 4. Return to PythonAnywhere and verify that your SSH key is working correctly by typing `ssh -T git@github.com` into the console.  Your response should look similar to the following screenshot:
 ![SSH Key Verified](https://github.com/WisdomWolf/python_class/raw/wiki/media/github_setup_images/python_anywhere_verify_ssh.png)
 
-[Clone Repository](https://github.com/WisdomWolf/python_class/wiki/Clone-Repository)
+## Clone Repository
+1. Follow the instructions on [Clone A Repository](https://github.com/WisdomWolf/python_class/wiki/Clone-a-Repository) to complete the setup
 
